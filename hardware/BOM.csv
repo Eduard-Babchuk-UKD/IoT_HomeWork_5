@@ -1,0 +1,10 @@
+Item,Quantity,Component,Description
+1,1,Arduino UNO R3,Microcontroller board
+2,1,HC-SR04 Ultrasonic Sensor,Distance measurement sensor
+3,1,LDR Photoresistor,Light-dependent resistor
+4,1,Resistor 10k Ohm,Voltage divider resistor for LDR
+5,1,LED (Red),Indicator LEDs
+6,1,LED (Yellow),Indicator LEDs
+7,1,LED (Green),Indicator LEDs
+8,3,Resistor 220 Ohm,Current limiting resistors for LEDs
+9,1,Servo Motor SG90,Micro servo motor
